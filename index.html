@@ -27,8 +27,8 @@
     <li>It drafts a script that uses only facts from those sources, and renders a video with AI-generated narration, captions and graphics.</li>
     <li>It uploads the finished video to <strong>our own channel</strong> through the YouTube Data API (<code>videos.insert</code>, and
         <code>thumbnails.set</code> for long videos). The description includes the source link and states that the narration is AI-generated.</li>
-    <li>Each video is uploaded as private. The channel owner reviews it in YouTube Studio and decides whether to make it public.
-        If YouTube approves this API project, uploads may instead be scheduled to go public a few hours later, which still leaves time to review, edit or cancel them.</li>
+    <li>Each video is uploaded as private and scheduled to go public automatically a few hours later. Until then, the channel owner
+        can review, edit or cancel it in YouTube Studio.</li>
   </ol>
 
   <h2>Who can use it</h2>
