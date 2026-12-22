@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xiaobai AI Daily Publisher</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand"><span class="dot"></span>Xiaobai AI Daily Publisher</div>
+  <nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+</div></header>
+<main><div class="wrap">
+  <h1>Xiaobai AI Daily Publisher</h1>
+  <p class="muted">Internal publishing tool for the YouTube channel 小白AI日常 (@xiaobaotwdaily)</p>
+  <p class="zh">小白AI日常 頻道的內部發片工具：整理公開的 AI 工具資訊，製作繁體中文教學影片，並上傳到我們自己的 YouTube 頻道。</p>
+
+  <h2>What it is</h2>
+  <p>Xiaobai AI Daily Publisher is a private tool run by the owner of the YouTube channel
+  <a href="https://www.youtube.com/@xiaobaotwdaily">小白AI日常 (@xiaobaotwdaily)</a>. The channel publishes beginner-friendly
+  Traditional Chinese (Taiwan) videos that explain new AI tools: short explainers and step-by-step tutorials.</p>
+
+  <h2>How it works</h2>
+  <ol>
+    <li>It collects public information about new AI tools, such as official blogs, GitHub READMEs and Hugging Face pages.</li>
+    <li>It drafts a script that uses only facts from those sources, and renders a video with AI-generated narration, captions and graphics.</li>
+    <li>It uploads the finished video to <strong>our own channel</strong> through the YouTube Data API (<code>videos.insert</code>, and
+        <code>thumbnails.set</code> for long videos). The description includes the source link and states that the narration is AI-generated.</li>
+    <li>Each video is uploaded as private. The channel owner reviews it in YouTube Studio and decides whether to make it public.
+        If YouTube approves this API project, uploads may instead be scheduled to go public a few hours later, which still leaves time to review, edit or cancel them.</li>
+  </ol>
+
+  <h2>Who can use it</h2>
+  <p>Only the channel owner. The tool is not offered, sold or distributed to anyone else, and it never accesses other users' accounts.</p>
+
+  <h2>Policies</h2>
+  <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> ·
+  This tool uses YouTube API Services. See the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the
+  <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+</div></main>
+<footer>Contact: <a href="mailto:yowlin0506@gmail.com">yowlin0506@gmail.com</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></footer>
+</body>
+</html>
